@@ -1,0 +1,9 @@
+year,t_shifted,reference_date,population,net_change,interval_years,avg_annual_change,cagr_pct,census_program,agency_proclamation,geographic_unit
+1990,0,1990-05-01,1601234,,,,,1990 Census of Population and Housing (1990 CPH),National Statistics Office (NSO / PSA),"City of Manila, National Capital Region (NCR)"
+1995,5,1995-09-01,1654761,53527.0,5.0,10705.4,0.6598073115527514,1995 Census of Population (1995 POPCEN),NSO / PSA (Proclamation No. 849),"City of Manila, National Capital Region (NCR)"
+2000,10,2000-05-01,1581082,-73679.0,5.0,-14735.8,-0.9068067762369902,2000 Census of Population and Housing (2000 CPH),NSO / PSA (Proclamation No. 28),"City of Manila, National Capital Region (NCR)"
+2007,17,2007-08-01,1660714,79632.0,7.0,11376.0,0.704444009629901,2007 Census of Population (2007 POPCEN),NSO / PSA (Proclamation No. 1489),"City of Manila, National Capital Region (NCR)"
+2010,20,2010-05-01,1652171,-8543.0,3.0,-2847.6666666666665,-0.17176730206747148,2010 Census of Population and Housing (2010 CPH),NSO / PSA (Proclamation No. 362),"City of Manila, National Capital Region (NCR)"
+2015,25,2015-08-01,1780148,127977.0,5.0,25595.4,1.503314309421433,2015 Census of Population (2015 POPCEN),"Philippine Statistics Authority (PSA, Proclamation No. 1269)","City of Manila, National Capital Region (NCR)"
+2020,30,2020-05-01,1846513,66365.0,5.0,13273.0,0.7347358090772582,2020 Census of Population and Housing (2020 CPH),"Philippine Statistics Authority (PSA, Proclamation No. 1179)","City of Manila, National Capital Region (NCR)"
+2024,34,2024-07-01,1902590,56077.0,4.0,14019.25,0.7507319721579808,2024 Census of Population and Community-Based Monitoring System (2024 POPCEN-CBMS),"Philippine Statistics Authority (PSA, Proclamation No. 973)","City of Manila, National Capital Region (NCR)"
