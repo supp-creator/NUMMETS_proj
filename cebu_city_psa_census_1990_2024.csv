@@ -1,0 +1,9 @@
+year,t_shifted,reference_date,population,net_change,interval_years,avg_annual_change,cagr_pct,census_program,agency_proclamation,geographic_unit
+1990,0,1990-05-01,610417,,,,,1990 Census of Population and Housing (1990 CPH),National Statistics Office (NSO / PSA),"Cebu City, Central Visayas (Region VII)"
+1995,5,1995-09-01,662299,51882.0,5.0,10376.4,1.64487727396474,1995 Census of Population (1995 POPCEN),NSO / PSA (Proclamation No. 849),"Cebu City, Central Visayas (Region VII)"
+2000,10,2000-05-01,718821,56522.0,5.0,11304.4,1.651392285397013,2000 Census of Population and Housing (2000 CPH),NSO / PSA (Proclamation No. 28),"Cebu City, Central Visayas (Region VII)"
+2007,17,2007-08-01,799762,80941.0,7.0,11563.0,1.5359885072219193,2007 Census of Population (2007 POPCEN),NSO / PSA (Proclamation No. 1489),"Cebu City, Central Visayas (Region VII)"
+2010,20,2010-05-01,866171,66409.0,3.0,22136.333333333332,2.6946040238905455,2010 Census of Population and Housing (2010 CPH),NSO / PSA (Proclamation No. 362),"Cebu City, Central Visayas (Region VII)"
+2015,25,2015-08-01,922611,56440.0,5.0,11288.0,1.270510168045469,2015 Census of Population (2015 POPCEN),"Philippine Statistics Authority (PSA, Proclamation No. 1269)","Cebu City, Central Visayas (Region VII)"
+2020,30,2020-05-01,964169,41558.0,5.0,8311.6,0.8850717328210189,2020 Census of Population and Housing (2020 CPH),"Philippine Statistics Authority (PSA, Proclamation No. 1179)","Cebu City, Central Visayas (Region VII)"
+2024,34,2024-07-01,965332,1163.0,4.0,290.75,0.030141871059874425,2024 Census of Population and Community-Based Monitoring System (2024 POPCEN-CBMS),"Philippine Statistics Authority (PSA, Proclamation No. 973)","Cebu City, Central Visayas (Region VII)"

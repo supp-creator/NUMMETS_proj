@@ -1,0 +1,9 @@
+year,t_shifted,reference_date,population,net_change,interval_years,avg_annual_change,cagr_pct,census_program,agency_proclamation,geographic_unit
+1990,0,1990-05-01,849947,,,,,1990 Census of Population and Housing (1990 CPH),National Statistics Office (NSO / PSA),"Davao City, Davao Region (Region XI)"
+1995,5,1995-09-01,1006840,156893.0,5.0,31378.6,3.4460049766115386,1995 Census of Population (1995 POPCEN),NSO / PSA (Proclamation No. 849),"Davao City, Davao Region (Region XI)"
+2000,10,2000-05-01,1147116,140276.0,5.0,28055.2,2.6430090691737185,2000 Census of Population and Housing (2000 CPH),NSO / PSA (Proclamation No. 28),"Davao City, Davao Region (Region XI)"
+2007,17,2007-08-01,1366153,219037.0,7.0,31291.0,2.527817971710733,2007 Census of Population (2007 POPCEN),NSO / PSA (Proclamation No. 1489),"Davao City, Davao Region (Region XI)"
+2010,20,2010-05-01,1449296,83143.0,3.0,27714.333333333332,1.9888240870159724,2010 Census of Population and Housing (2010 CPH),NSO / PSA (Proclamation No. 362),"Davao City, Davao Region (Region XI)"
+2015,25,2015-08-01,1632991,183695.0,5.0,36739.0,2.415417445050627,2015 Census of Population (2015 POPCEN),"Philippine Statistics Authority (PSA, Proclamation No. 1269)","Davao City, Davao Region (Region XI)"
+2020,30,2020-05-01,1776949,143958.0,5.0,28791.6,1.7040469417246795,2020 Census of Population and Housing (2020 CPH),"Philippine Statistics Authority (PSA, Proclamation No. 1179)","Davao City, Davao Region (Region XI)"
+2024,34,2024-07-01,1848947,71998.0,4.0,17999.5,0.99790719397439,2024 Census of Population and Community-Based Monitoring System (2024 POPCEN-CBMS),"Philippine Statistics Authority (PSA, Proclamation No. 973)","Davao City, Davao Region (Region XI)"
